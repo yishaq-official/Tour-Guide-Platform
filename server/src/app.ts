@@ -1,3 +1,4 @@
+//main app
 import express from "express";
 import { auth } from "./lib/auth.js";
 import { toNodeHandler } from "better-auth/node";
@@ -35,7 +36,7 @@ app.use("/api/user", userRoutes);
 app.use("/api/rag", ragRoutes);
 
 app.get("/api/hello", (req: Request, res: Response) => {
-    res.send("Hello World");
+  res.send("Hello World");
 });
 
 
