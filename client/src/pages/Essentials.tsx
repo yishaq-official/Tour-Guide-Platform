@@ -16,7 +16,7 @@ export function Essentials() {
             Ethiopia Tourist Essentials
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Your complete guide to mobile networks, digital wallets, ride-hailing apps, power standards, visas, and interactive Amharic phrasebook.
+            Your complete guide to mobile networks, digital wallets, ride-hailing apps, power standards, visas, interactive Amharic phrasebook and so on.
           </p>
         </div>
       </div>
