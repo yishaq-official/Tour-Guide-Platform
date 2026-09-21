@@ -29,4 +29,3 @@ const seedData = async () => {
 };
 
 seedData();
-//seed cultures
