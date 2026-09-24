@@ -49,4 +49,4 @@ This document outlines the detailed implementation plan for building a comprehen
 ## 3. UI/UX Design Aesthetics
 - **Color Palette:** Vibrant colors reflecting Ethiopian culture, balanced with modern glassmorphism or sleek dark mode support.
 - **Typography:** Modern fonts (e.g., Inter, Outfit) for high readability.
-- **Animations:** Smooth page transitions, hover effects on cards, and scroll-triggered animations to wow the user.
+- **Animations:** Smooth page transitions, hover effects on cards, and scroll-triggered animations to wow the user..
