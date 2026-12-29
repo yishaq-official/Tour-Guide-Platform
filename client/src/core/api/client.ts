@@ -54,11 +54,12 @@ export async function apiClient<T>(
   const response = await fetch(url, config);
 
   if (!response.ok) {
-    let errorData: unknown;
+    const rawText = await response.text();
+    let errorData: unknown = rawText;
     try {
-      errorData = await response.json();
+      errorData = rawText ? JSON.parse(rawText) : "";
     } catch {
-      errorData = await response.text();
+      // Keep raw text when error response is not valid JSON
     }
     const message =
       (errorData as { error?: { message?: string }; message?: string })?.error?.message ||
